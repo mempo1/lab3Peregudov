@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">lab3Peregudov</string>
+    <string name="action_settings">Settings</string>
+    <!-- fragments -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Contact List -->
+    <string name="empty_contact_list">Список контактів порожній</string>
+    <string name="add_contact">Додати контакт</string>
+    <string name="contact_photo">Фото контакту</string>
+    <string name="contact_name_placeholder">Contact Name</string>
+    <string name="contact_email_placeholder">email@example.com</string>
+    <string name="contact_phone_placeholder">+380123456789</string>
+    <!-- Add Contact -->
+    <string name="contact_name">Ім\'я</string>
+    <string name="contact_email">Електронна пошта</string>
+    <string name="contact_phone">Телефон</string>
+    <string name="take_photo">Take photo</string>
+    <string name="add_button">Add</string>
+    <string name="contact_name_hint">Введіть ім\'я</string>
+    <string name="contact_email_hint">Введіть email</string>
+    <string name="contact_phone_hint">Введіть телефон</string>
+    <!-- errors -->
+    <string name="fill_all_fields">Будь ласка, заповніть всі поля</string>
+    <string name="take_photo_first">Будь ласка, зробіть фото</string>
+</resources>
